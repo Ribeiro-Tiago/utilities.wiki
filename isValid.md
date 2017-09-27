@@ -1,4 +1,4 @@
-# isValid
+[Home](https://github.com/Ribeiro-Tiago/utilities/wiki/)
 
     /* Validates the received obj according the validation rules
     * @param {array|object} obj - array or single object with obj (either DOM object or value) to be validated, validation rules and custom error messages (if the user wants)
