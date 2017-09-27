@@ -3,7 +3,7 @@
 In this wiki you'll find all functions and respective comments. You can find more of my work on <http://www.tiago-ribeiro.com/>
 
 ## Index
-* [isValid](https://github.com/Ribeiro-Tiago/utilities/wiki/)
+* [isValid](https://github.com/Ribeiro-Tiago/utilities/wiki/isValid)
 * [handleValidationErrors](https://github.com/Ribeiro-Tiago/utilities/wiki/)
 * [removeValdiationErrors](https://github.com/Ribeiro-Tiago/utilities/wiki/)
 * [isNumber](https://github.com/Ribeiro-Tiago/utilities/wiki/)
